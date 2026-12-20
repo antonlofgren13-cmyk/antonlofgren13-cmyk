@@ -29,10 +29,12 @@
 | [**Träningslogg**](https://antonlofgren13-cmyk.github.io/traningslogg/) | Tränings- och matapp som mina kompisar använder, med PR-märken, statistik och offline-stöd |
 | [**Zero to a Thousand**](https://antonlofgren13-cmyk.github.io/zero-to-a-thousand/) | Samla registreringsskyltar 001–999. Tio spel, kamera och idén är min pappas |
 
+<!-- ORM: tas fram när Actionen "Orm" har körts en gång
 ### Aktivitet
 <p align="center">
   <img src="https://raw.githubusercontent.com/antonlofgren13-cmyk/antonlofgren13-cmyk/output/github-snake-dark.svg" alt="Ormen äter mina commits" />
 </p>
+-->
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:26446f,55:14254a,100:080e1b&height=110&section=footer" width="100%" />
